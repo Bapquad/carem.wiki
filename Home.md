@@ -7,7 +7,19 @@ CaremJs developed with OOP, clearly. Helps you easy in learning it and make your
 
 Thank you for using CaremJs, we take care and updates it for every time. Every feedback from you wish send to us at github issues.
 
-### Learning Carem includes following contents:
+### Quick install
+You can install quickly CaremJS with only.
+```
+npm install --save @bapquad/carem
+```
+
+### Quick start
+You can start quickly CaremJS with only.
+```javascript
+import {Carem} from '@bapquad/carem'
+```
+
+### Learning CaremJS includes following contents:
 * [Getting Start](https://github.com/Bapquad/carem/wiki)
 * [Working with Layer](https://github.com/Bapquad/carem/wiki)
 * [Working with Symbol](https://github.com/Bapquad/carem/wiki)
