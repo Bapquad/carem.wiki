@@ -20,19 +20,19 @@ import {Carem} from '@bapquad/carem'
 ```
 
 ### Learning CaremJS includes following contents:
-* [Getting Start](https://github.com/Bapquad/carem/wiki)
-* [Working with Layer](https://github.com/Bapquad/carem/wiki)
-* [Working with Symbol](https://github.com/Bapquad/carem/wiki)
-* [Working with Filter](https://github.com/Bapquad/carem/wiki)
-* [Working with AssetManager](https://github.com/Bapquad/carem/wiki)
-* [Physics for game](https://github.com/Bapquad/carem/wiki)
-* [Programing with WorldLimit](https://github.com/Bapquad/carem/wiki)
-* [Detecting the collision](https://github.com/Bapquad/carem/wiki)
-* [Working with Button](https://github.com/Bapquad/carem/wiki)
-* [Making a Sprite](https://github.com/Bapquad/carem/wiki)
-* [Working with Scroller](https://github.com/Bapquad/carem/wiki)
-* [Creating a particle effect](https://github.com/Bapquad/carem/wiki)
-* [Layout with Tile](https://github.com/Bapquad/carem/wiki)
+* [Getting Start](https://github.com/Bapquad/carem/wiki/Getting-Start)
+* [Working with Layer](https://github.com/Bapquad/carem/wiki/Working-with-Layer)
+* [Working with Symbol](https://github.com/Bapquad/carem/wiki/Working-with-Symbol)
+* [Working with Filter](https://github.com/Bapquad/carem/wiki/Working-with-Filter)
+* [Working with AssetManager](https://github.com/Bapquad/carem/wiki/Working-with-AssetManager)
+* [Physics for game](https://github.com/Bapquad/carem/wiki/Physics-for-game)
+* [Programing with WorldLimit](https://github.com/Bapquad/carem/wiki/Programing-with-WorldLimit)
+* [Detecting the collision](https://github.com/Bapquad/carem/wiki/Detecting-the-collision)
+* [Working with Button](https://github.com/Bapquad/carem/wiki/Working-with-Button)
+* [Making a Sprite](https://github.com/Bapquad/carem/wiki/Making-a-Sprite)
+* [Working with Scroller](https://github.com/Bapquad/carem/wiki/Working-with-Scroller)
+* [Creating a particle effect](https://github.com/Bapquad/carem/wiki/Creating-a-particle-effect)
+* [Layout with Tile](https://github.com/Bapquad/carem/wiki/Layout-with-Tile)
 
 ### API References
-You can learn more about CaremJS API on Github Wiki at [here](https://github.com/Bapquad/carem/wiki)
+You can learn more about CaremJS API on Github Wiki at [here](https://github.com/Bapquad/carem/wiki/API-References)
