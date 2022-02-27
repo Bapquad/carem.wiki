@@ -33,3 +33,14 @@ You can remove any elements from rendering right in runtime.
 ```javascript
 layer.remove(text);
 ```
+### Rendering a layer
+You can render your layout by using
+```javascript
+layer.Swap();
+```
+Any element included into layer will displayed when swap the layer.
+### Clear the drawing
+Layer has a feature allow you clear the result of rendering.
+```javascript
+layer.Clear();
+```
