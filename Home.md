@@ -1,7 +1,7 @@
 ## Carem JS
 > *This is an open source Javascript library allow you develop graphics apps, or graphics on web canvas.*
 
-In first version, CaremJS has two indivially part. The first part is specified in graphics, and the second part specified with video game components. Then now these part was included into one package. CaremJs was initial released from July, 2017 by Bapquad.
+In first version, CaremJS has two indivially parts. The first part is specified in graphics, and the second part specified with video game components. Then now these part was included into one package. CaremJs was initial released from July, 2017 by Bapquad.
 
 CaremJs developed with OOP, clearly. Helps you easy in learning it and make your app with graphics 2D on casvas or make 2D games for web.
 
