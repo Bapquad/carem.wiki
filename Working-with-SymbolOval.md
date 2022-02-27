@@ -1,6 +1,6 @@
 > *In this guide, we understand how to draw an oval shape.*
 
-We creates an oval symbol with the `Carem.SymbolOval` class.
+We create an oval symbol with the `Carem.SymbolOval` class.
 
 ### Create new a SymbolOval
 Let's prepare the script with a layer like as following.
