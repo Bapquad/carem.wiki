@@ -87,12 +87,15 @@ Namespace `Carem` has following classes allow you work with your games.
 For using the constants, maybe you need to import them from the package.
 
 **How to use**
+
 By example, we need to use the `CAREM_PATH_RECT` constant.
 ```javascript
 import {CAREM_PATH_RECT} from '@bapquad/carem'
 
 console.log(CAREM_PATH_RECT);
 ```
+
+So that, you can apply this usage for other constants.
 
 #### `CAREM_PATH_RECT`
 Hold the `1000` value.
