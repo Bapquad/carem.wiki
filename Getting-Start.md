@@ -1,5 +1,28 @@
 > *This content show you how to download and install CaremJS to your project, and I will help you make the first project by drawing the `"Hello world"` text on a canvas as well.*
 
+### Setup the programming essentials
+First, you should install some tools for creating a project with NodeJS.
+1. Setup [NodeJS](https://nodejs.org/en/) with lastest version.
+2. Setup Parcel bundler at [here](https://parceljs.org/).
+
+### Download full source code.
+CaremJS is an open source project allow you download and modify with your preferrences.
+
+So that, you can download full source on the Github.com at `https://github.com/bapquad/carem`.
+
+### Download the samples
+You can download the samples of the guides at [here](https://github.com/bapquad/samples).
+
+### Installation
+You maybe just want to install it into your project by using
+```
+npm install --save @bapquad/carem
+```
+Now, in your source code, you can import it
+```javascript
+import {Carem} from '@bapquad/carem'
+```
+
 ### The first trailer
 ![ARC-SYMBOL](https://user-images.githubusercontent.com/9875274/155870380-7f7f5613-15ff-41e5-9342-e72f74871354.JPG)
 
@@ -23,29 +46,6 @@ myArc.SetPosition(320/2, 480/2);
 
 // Swap your drawing
 layer.Swap();
-```
-
-### Setup the programming essentials
-First, you should install some tools for creating a project with NodeJS.
-1. Setup [NodeJS](https://nodejs.org/en/) with lastest version.
-2. Setup Parcel bundler at [here](https://parceljs.org/).
-
-### Download full source code.
-CaremJS is an open source project allow you download and modify with your preferrences.
-
-So that, you can download full source on the Github.com at `https://github.com/bapquad/carem`.
-
-### Download the samples
-You can download the samples of the guides at [here](https://github.com/bapquad/samples).
-
-### Installation
-You maybe just want to install it into your project by using
-```
-npm install --save @bapquad/carem
-```
-Now, in your source code, you can import it
-```javascript
-import {Carem} from '@bapquad/carem'
 ```
 
 ### Create a new project
@@ -117,3 +117,141 @@ After build your code, you maybe refresh the project on your browser in order to
 
 Next, you can goto the drawing the "Hello world" text to the canvas.
 ### Create `"HelloWorld"` text
+After you had installed and created the new project, let's create the `"Hello World"` text for your apps or games.
+#### Create the canvas tag
+You must be create the canvas tag in order to host your graphics which you want to draw for your application.
+
+Now, with the new created project, let's put following HTMLs to your *`index.html`* file.
+```html
+...
+<canvas id="drawing" width="320" height="480">
+  Your browser hasn't supported the canvas. Get to update your browser.
+</canvas>
+...
+```
+Then, your *`index.html`* file look like as following code.
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="main.js" type="module"></script>
+    <title>My Application</title>
+  </head>
+  <body>
+    <canvas id="drawing" width="320" height="480">
+      Your browser hasn't supported the canvas. Get to update your browser.
+    </canvas>
+  </body>
+</html>
+```
+#### Hacking you script
+Next, you can open the *`src/app.js`* script file into your editor, and put the following code.
+```javascript
+import {Carem} from '@bapquad/carem'
+
+// Create new layer
+let layer = new Carem.Layer("drawing");
+
+// Set the layer background
+layer.SetBackground(0, 0, 255, 100);
+
+// Swap your drawing
+layer.Swap();
+```
+On above code in your script file, First thing we have to do that import the `Carem` module into your project.
+```javascript
+import {Carem} from '@bapquad/carem'
+```
+Next, we created a layer contains drawing objects.
+```javascript
+// Create new layer
+let layer = new Carem.Layer("drawing");
+```
+Then, we will set a background color to our layer like as below code
+```javascript
+// Set the layer background
+layer.SetBackground(0, 0, 255, 100);
+```
+For rendering the drawing, we have to swap the layer with `Swap` method like as following code.
+```javascript
+// Swap your drawing
+layer.Swap();
+```
+Now, let's build your code by typing the following command in your terminal.
+```
+npm run build
+```
+When we run your project in the browser, we have the result like as the following figure.
+
+![Figure-1](https://user-images.githubusercontent.com/9875274/155874946-826753bd-983a-4d2a-aead-60c820f1fb1b.JPG)
+
+#### Puts the `"Hello world"` text
+Now, we can write some texts into your canvas by using `Carem.SymbolText` class. Let's add to your script with the following code.
+```javascript
+let text = new Carem.SymbolText();
+text.AddText("Hello World", 320/2, 480/2);
+text.SetBackground([{r:255, g:255, b:255, a:1, stop:0}]);
+text.SetSize(48);
+text.SetAlign("center");
+text.SetFont("Times New Roman");
+layer.Add(text);
+```
+Then, your script file look like as following
+```javascript
+import {Carem} from '@bapquad/carem'
+
+// Create new layer
+let layer = new Carem.Layer("drawing");
+
+// Set the layer background
+layer.SetBackground(0, 0, 255, 100);
+
+// Create the "Hello world" text
+let text = new Carem.SymbolText();
+text.AddText("Hello World", 320/2, 480/2);
+text.SetBackground([{r:255, g:255, b:255, a:1, stop:0}]);
+text.SetSize(48);
+text.SetAlign("center");
+text.SetFont("Times New Roman");
+layer.Add(text);
+
+// Swap your drawing
+layer.Swap();
+```
+OK, now we maybe rebuild your script one more again, and receives the result on your browser like as following figure
+
+![Figure-2](https://user-images.githubusercontent.com/9875274/155875071-cab4d354-da19-4908-bc04-47046344906e.JPG)
+
+Great! now allow me explain about the above code we created.
+
+First, we use the `Carem.SymbolText` class to create new a text object.
+```javascript
+let text = new Carem.SymbolText();
+```
+Next, we add some text such that `"Hello world"` into the text object with the position be in the central of the layer.
+```javascript
+text.AddText("Hello World", 320/2, 480/2);
+```
+Next, we set the text color with `SetBackground` method like as following code. 
+```javascript
+text.SetBackground([{r:255, g:255, b:255, a:1, stop:0}]);
+```
+Since the color maybe gradient colors, I will use the array of colors that `[{r:255, g:255, b:255, a:1, stop:0}]`.
+
+Next, we set the font size for the text with `48` value.
+```javascript
+text.SetSize(48);
+```
+Then, we set text alignment with center of the text line.
+```javascript
+text.SetAlign("center");
+```
+Next, we set some font name into our text.
+```javascript
+text.SetFont("Times New Roman");
+```
+Finally, we will add the text into our layer.
+```javascript
+layer.Add(text);
+```
+Easy done! we had a screen with the `"Hello world"` text. Good luck and see you at the another content.
