@@ -1,6 +1,6 @@
 > *In this guide, we make the Blur filter with an image.*
 
-To be continue with this guide, we reuse the source code from [Working with SymbolImage] guide.
+To be continue with this guide, we reuse the source code from [Working with SymbolImage](https://github.com/Bapquad/carem/wiki/Working-with-SymbolImage) guide.
 ### Setup the Blur filter
 Open the source code in your editor and modify the source code like as following.
 ```javascript
