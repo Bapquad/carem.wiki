@@ -1,6 +1,7 @@
 > *Manipulates the graphics data of the element.*
 
-This is the explaination about what happens inside the engine. It's not use directly in developing a game.
+|This is the explaination about what happens inside the engine. It's not use directly in developing a game.         |
+|--------------|
 
 This class extended by:
 
