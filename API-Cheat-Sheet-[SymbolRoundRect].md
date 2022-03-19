@@ -95,7 +95,7 @@ console.log(symbol.radiusRightBottom);
 #### `radiusLeftBottom`
 Holds the rounded corner radius between the left edge and bottom edge.
 
-The below example show you how to access the radiusLeftBottom member.
+The below example show you how to access the `radiusLeftBottom` member.
 
 **Example**
 ```javascript
