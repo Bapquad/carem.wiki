@@ -5,7 +5,7 @@ This class is extended from:
 [Graphics](https://github.com/Bapquad/carem/wiki/API-Cheat-Sheet-%5BGraphics%5D), 
 [SceneObject](https://github.com/Bapquad/carem/wiki/API-Cheat-Sheet-%5BSceneObject%5D)
 
-**Parameter**
+**Parameters**
 * `asset:object` - The asset used to make a particle. Required
 * `density:number` - The density of particles. Required
 * `layer:object` - The layer contains drawing context. Required
